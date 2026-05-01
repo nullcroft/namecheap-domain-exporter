@@ -1,0 +1,14 @@
+namecheap:
+  api_user: ""
+  api_key: ""
+  username: ""
+  client_ip: ""
+  endpoint: ""
+  page_size: 100
+  timeout: "10s"
+
+server:
+  address: ":8080"
+  metrics_path: "/metrics"
+
+refresh_interval: "1h"
